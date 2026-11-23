@@ -1,0 +1,21 @@
+{
+  "name": "anime-claudecode",
+  "displayName": "Anime Clip Desk",
+  "version": "0.1.0",
+  "description": "Run a faceless anime clip page with the fewest human actions. You approve every post.",
+  "author": {
+    "name": "Bodila51",
+    "url": "https://github.com/Bodila51"
+  },
+  "keywords": [
+    "anime",
+    "clipping",
+    "reaction",
+    "video",
+    "shorts",
+    "whop"
+  ],
+  "skills": [
+    "./skills/"
+  ]
+}

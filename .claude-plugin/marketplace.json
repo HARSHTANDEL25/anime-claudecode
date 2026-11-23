@@ -1,0 +1,25 @@
+{
+  "name": "anime-claudecode",
+  "description": "A faceless anime clipping desk: find what's airing, trending reactions and campaigns, cut captioned vertical clips, check the rules, learn from real numbers.",
+  "owner": {
+    "name": "Bodila51",
+    "url": "https://github.com/Bodila51"
+  },
+  "plugins": [
+    {
+      "name": "anime-claudecode",
+      "source": "./",
+      "description": "Run a faceless anime clip page with the fewest human actions. You approve every post.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "anime",
+        "clipping",
+        "reaction",
+        "video",
+        "shorts",
+        "whop"
+      ]
+    }
+  ]
+}
